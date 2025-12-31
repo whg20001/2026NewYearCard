@@ -1,0 +1,10 @@
+# Netlify 配置
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# SPA 路由重定向
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
